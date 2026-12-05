@@ -1,0 +1,1093 @@
+{
+  "legislative_session": "2025s1",
+  "identifier": "HF 9",
+  "title": "Tax finance and policy bill.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations",
+    "Taxation"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mn-2025s1-hf9"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduction and first reading",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Second reading",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Third reading",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Bill was passed",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Presented to Governor 06/12/2025",
+      "date": "2025-06-12",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Governor approval 06/14/2025",
+      "date": "2025-06-14",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Secretary of State, Filed 06/14/2025",
+      "date": "2025-06-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Received from House",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Introduction and first reading",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Urgency declared rules suspended",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Second reading",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Third reading Passed",
+      "date": "2025-06-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Presentment date 06/12/25",
+      "date": "2025-06-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Governor's action Approval 06/14/25",
+      "date": "2025-06-14",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    },
+    {
+      "description": "Secretary of State Chapter 13 06/14/25",
+      "date": "2025-06-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T21:01:49Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Davids",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Davids\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gomez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Gomez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rest",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rest\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [
+    {
+      "identifier": "SF 20",
+      "legislative_session": "2025s1",
+      "relation_type": "companion"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Introduction",
+      "links": [
+        {
+          "url": "https://www.revisor.mn.gov/bills/94/2025/1/HF/9/versions/0/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2025-06-09",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [
+    {
+      "publication": "Minnesota Session Laws - 2025 1st Special Session",
+      "citation": "Chapter 13",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 10A.02 subdivision 11b",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 10A.322 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 41A.30 subdivision 5",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 270C.445 subdivision 3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0132",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0132",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0132",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0132",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.06 subdivision 23",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.068 subdivision 3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.068",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.068",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.068",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0695 subdivision 1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0695 subdivision 3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.091 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290A.03 subdivision 3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 272.02 subdivision 7",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 272.02 subdivision 19",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 272.02",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 272.02",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 272.02",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 273.117",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 273.128 subdivision 1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 273.13 subdivision 23",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 273.38",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 273.41",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 279.37 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 449.08",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 469.1812",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 469.1813 subdivision 1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 469.1813 subdivision 6",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 469.1813",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 289A.20 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 289A.60",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 295.81 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.68 subdivision 42",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297G.09 subdivision 10",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290C.07",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290C.10",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 477A.013 subdivision 1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 477A.19 subdivision 5",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 469.176 subdivision 4n",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Laws 2010",
+      "citation": "chapter 389 article 7 section 22 as amended by Laws 2011 chapter 112 article 11 section 16",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Laws 2013",
+      "citation": "chapter 143 article 9 section 21",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Laws 2014",
+      "citation": "chapter 308 article 6 section 9 as amended by Laws 2017 First Special Session chapter 1 article 6 section 12",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Laws 2017",
+      "citation": "First Special Session chapter 1 article 6 section 22",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Laws 1996",
+      "citation": "chapter 471 article 2 section 29 subdivision 1 as amended by Laws 2006 chapter 259 article 3 section 3 Laws 2011 First Special Session chapter 7 article 4 section 4 and Laws 2017 First Special Session chapter 1 article 5 section 6",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Laws 1996",
+      "citation": "chapter 471 article 2 section 29 subdivision 4 as amended by Laws 2006 chapter 259 article 3 section 4 and Laws 2017 First Special Session chapter 1 article 5 section 7",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 373.40 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 446A.086 subdivision 1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 446A.086 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 462C.04 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 469.104",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 469.154 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 469.1813 subdivision 5",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 474A.091 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 474A.091 subdivision 2a",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 475.521 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 641.23",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 3.192",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 3.8855 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 3.8855 subdivision 3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 3.8855 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 3.8855 subdivision 5",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 3.8855 subdivision 7",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 3.8855 subdivision 8",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 8.31 subdivision 2c",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 16A.151 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 37.31 subdivision 1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 270C.11 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 289A.60 subdivision 12",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0693 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290A.19",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 295.53 subdivision 4a",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 295.54 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 295.81 subdivision 10",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 609.902 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 116U.27 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0132 subdivision 26 as amended by Laws 2025 chapter 20 section 230",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0132 subdivision 34",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0134 subdivision 20",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0693 subdivision 1",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0693 subdivision 6",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0693 subdivision 8",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 290.0695 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Laws 2023",
+      "citation": "chapter 1 section 22",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.71 subdivision 54",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.75 subdivision 1 as amended by Laws 2025 chapter 20 section 233",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.75 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.75 subdivision 3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.94",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.99 subdivision 10",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.995 subdivision 2",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297A.995 subdivision 10",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 270C.445 subdivision 3",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 270C.445 subdivision 6",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 273.13 subdivision 22",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 289A.12 subdivision 18",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297E.06 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Minnesota Statutes 2024",
+      "citation": "section 297I.20 subdivision 4",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    },
+    {
+      "publication": "Laws 2023",
+      "citation": "chapter 1 section 28",
+      "citation_type": "final",
+      "effective": null,
+      "expires": null,
+      "url": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/13/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.revisor.mn.gov/bills/94/2025/1/HF/9?body=House",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mn/government",
+    "name": "Minnesota",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mn"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T21:01:49Z"
+  }
+}

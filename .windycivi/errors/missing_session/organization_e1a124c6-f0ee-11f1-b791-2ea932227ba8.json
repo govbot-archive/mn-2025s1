@@ -1,0 +1,14 @@
+{
+  "name": "Minnesota State Legislature",
+  "classification": "legislature",
+  "parent_id": null,
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mn/government",
+    "name": "Minnesota",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mn"
+  }
+}
