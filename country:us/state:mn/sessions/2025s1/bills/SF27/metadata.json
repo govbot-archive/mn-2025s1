@@ -84,6 +84,7 @@
     "division_id": "ocd-division/country:us/state:mn"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T21:01:49Z"
+    "logs_latest_update": "2026-12-05T21:01:49Z",
+    "text_extraction_latest_update": "2026-12-05T21:02:39.349223Z"
   }
 }
